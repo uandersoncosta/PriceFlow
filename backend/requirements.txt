@@ -1,0 +1,30 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+python-multipart
+python-dotenv
+
+# Agente de IA e Gemini
+agno
+google-genai
+
+# Extração e processamento de PDF
+pymupdf
+pdfplumber
+pypdf
+
+# OCR
+pytesseract
+Pillow
+
+# Exportação Excel
+openpyxl
+
+# Requisições HTTP
+httpx
+requests
+# Testes
+pytest
