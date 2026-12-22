@@ -156,5 +156,3 @@ npm run build
 - O processamento de PDFs usa `BackgroundTasks` do FastAPI (não é uma fila durável); ao reiniciar o servidor, documentos que ficaram em andamento são marcados automaticamente como `FAILED`.
 - As tabelas do SQLite são criadas na inicialização (`create_all`).
 - Para ambiente de produção, recomenda-se evoluir para PostgreSQL + Alembic, fila durável (Celery/RQ), armazenamento de arquivos em object storage e autenticação/autorização de usuários.
-
-Para detalhes completos da especificação, consulte [backend/BACKEND.md](backend/BACKEND.md) e [frontend/FRONTEND.md](frontend/FRONTEND.md).

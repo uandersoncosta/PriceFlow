@@ -1,0 +1,14 @@
+.venv
+venv
+__pycache__
+*.py[cod]
+.env
+.pytest_cache
+priceflow.db
+storage/documents/*.pdf
+tests
+.git
+.gitignore
+BACKEND.md
+README.md
+wrangler.jsonc
