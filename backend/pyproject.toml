@@ -1,0 +1,31 @@
+[project]
+name = "priceflow-backend"
+version = "0.1.0"
+description = "Backend FastAPI do PriceFlow - Leitura e Gestão de Tabelas de Preços"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic",
+    "pydantic-settings",
+    "sqlalchemy",
+    "python-multipart",
+    "python-dotenv",
+    "agno",
+    "google-genai",
+    "pymupdf",
+    "pdfplumber",
+    "pypdf",
+    "pytesseract",
+    "Pillow",
+    "openpyxl",
+    "httpx",
+    "requests",
+]
+
+[dependency-groups]
+dev = [
+    "workers-py",
+    "workers-runtime-sdk",
+    "pytest",
+]

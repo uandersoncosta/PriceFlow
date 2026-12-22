@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "priceflow-backend",
+  "main": "app/main.py",
+  "compatibility_date": "2026-12-21",
+  "compatibility_flags": ["python_workers"]
+}
